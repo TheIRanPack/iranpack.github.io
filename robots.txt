@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iranpack.github.io/sitemap.xml
